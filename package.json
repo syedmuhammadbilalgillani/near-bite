@@ -4,14 +4,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node init && next build",
+    "build": "next build",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:push": "drizzle-kit push",
     "db:studio": "drizzle-kit studio",
-    "dev": "node init && next dev -H 192.168.0.102",
+    "dev": "next dev -H 192.168.0.102",
     "lint": "next lint",
-    "start": "node init && next start"
+    "start": "next start"
   },
   "dependencies": {
     "@auth/drizzle-adapter": "^1.1.0",
